@@ -513,7 +513,7 @@ By contributing, you agree to:
 
 ### Copyright
 
-Copyright 2026 by Samuel J. Tirwa & Gabriel Leiria-Roussin.
+Copyright 2026 by MagicBlueEntity.
 
 ## Getting Started
 
@@ -587,4 +587,4 @@ Thank you for your interest in contributing to EncryptHome. Your contributions h
 
 Remember: Security is not an afterthought—it's the foundation of everything we do.
 
-© 2026 by Samuel J. Tirwa & Gabriel Leiria-Roussin.
+© 2026 by MagicBlueEntity.

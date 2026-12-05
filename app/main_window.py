@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Samuel J. Tirwa & Gabriel Leiria-Roussin
+# Copyright (c) 2026 MagicBlueEntity
 
 # ANCORATE EncryptHome - gesplittetes Modul
 # (aus main.py extrahiert; Ausgangspunkt bleibt main.py)
@@ -217,7 +217,7 @@ class App(QMainWindow):
 
         # Statusmeldungen in der nativen Statusleiste
         self.status = QLabel(
-            "Bereit. Kein Tresor geöffnet. - 2026 by Samuel J. Tirwa & Gabriel Leiria-Roussin"
+            "Bereit. Kein Tresor geöffnet. - 2026 by MagicBlueEntity"
         )
         self.status.setObjectName("status")
         self.status.setSizePolicy(

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Samuel J. Tirwa & Gabriel Leiria-Roussin
+# Copyright (c) 2026 MagicBlueEntity
 
 # Shared utility functions for ANCORATE EncryptHome
 

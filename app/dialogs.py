@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Samuel J. Tirwa & Gabriel Leiria-Roussin
+# Copyright (c) 2026 MagicBlueEntity
 
 # ANCORATE EncryptHome - gesplittetes Modul
 # (aus main.py extrahiert; Ausgangspunkt bleibt main.py)
@@ -32,7 +32,7 @@ class SetupDialog(QDialog):
 
         lbl = QLabel(
             f"""Willkommen bei ANCORATE {edition} {version_year}.
-© 2026 by Samuel J. Tirwa & Gabriel Leiria-Roussin (MIT License)
+© 2026 by MagicBlueEntity (MIT License)
 
 Ein lokaler PC‑Key wird nun erzeugt
 und dauerhaft an dieses Gerät gebunden."""
@@ -88,7 +88,7 @@ class LoginDialog(QDialog):
             f"Willkommen bei {edition}, deinem sicheren Dateimanager von ANCORATE.\n"
             "Die Anmeldung erfolgt über dein registriertes Gerät.\n\n"
             f"ANCORATE {edition} {version}\n"
-            "by Samuel J. Tirwa & Gabriel Leiria‑Roussin"
+            "by MagicBlueEntity"
         )
         lbl.setObjectName("DialogIntro")
         lbl.setWordWrap(True)
@@ -1088,7 +1088,7 @@ class AboutDialog(QDialog):
 
         rows = [
             ("Version", f"{version}  ({type_edition})"),
-            ("Entwicklung", "Samuel J. Tirwa · Gabriel Leiria-Roussin"),
+            ("Entwicklung", "MagicBlueEntity"),
             ("Lizenz", "MIT / Open Source"),
         ]
         for i, (k, v) in enumerate(rows):
@@ -1141,7 +1141,7 @@ class AboutDialog(QDialog):
         flay = QHBoxLayout(footer)
         flay.setContentsMargins(34, 18, 34, 18)
 
-        copy_lbl = QLabel("© 2026 Samuel J. Tirwa & Gabriel Leiria-Roussin — MIT License")
+        copy_lbl = QLabel("© 2026 MagicBlueEntity — MIT License")
         copy_lbl.setObjectName("Copyright")
 
         close_btn = QPushButton("Schließen")

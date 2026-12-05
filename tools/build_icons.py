@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Samuel J. Tirwa & Gabriel Leiria-Roussin
+# Copyright (c) 2026 MagicBlueEntity
 
 """Erzeugt den SVG-Glyphensatz in utilities/assets/ui.
 

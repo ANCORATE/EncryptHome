@@ -37,4 +37,4 @@ Full docs are also maintained in the GitHub Wiki.
 
 ## License
 
-MIT © 2026 Samuel J. Tirwa & Gabriel Leiria-Roussin. See [LICENSE](LICENSE).
+MIT © 2026 MagicBlueEntity. See [LICENSE](LICENSE).

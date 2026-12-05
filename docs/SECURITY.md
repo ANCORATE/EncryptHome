@@ -547,4 +547,4 @@ For security concerns or vulnerability reports, contact the ANCORATE security te
 
 This security documentation is part of the open source project. See the project [LICENSE](../LICENSE) for terms.
 
-© 2026 by Samuel J. Tirwa & Gabriel Leiria-Roussin.
+© 2026 by MagicBlueEntity.
